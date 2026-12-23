@@ -1,6 +1,6 @@
 import { courses, categories } from "@/types/courses";
 
-const API_URL = "http://localhost:3005";
+const API_URL = "https://courses-mock-api.onrender.com";
 
 export const getCourses = async (): Promise<courses[]> => {
   const res = await fetch(`${API_URL}/courses`);
