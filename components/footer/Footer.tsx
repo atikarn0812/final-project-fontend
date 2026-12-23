@@ -9,7 +9,7 @@ import { IoIosMail } from "react-icons/io";
 async function Footer() {
   const categoriess = await getCategories();
   return (
-    <div className=" border-t-2 border-blue-600 pt-3 ">
+    <div className=" border-t-2 bg-sky-100 dark:bg-slate-800 border-blue-600 pt-3 ">
       <div className="max-w-5xl mx-auto w-full px-6 flex flex-col gap-y-2.5 md:grid grid-cols-12 py-3 ">
         <div className="hidden md:block col-span-3">
           <Link href={"/"} className="flex items-center">
