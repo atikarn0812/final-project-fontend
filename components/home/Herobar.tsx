@@ -6,7 +6,7 @@ import Link from "next/link";
 function Herobar() {
   return (
     <div className="relative">
-      <div className=" w-full h-60 md:h-80 lg:h-95  overflow-hidden">
+      <div className=" w-full h-85 md:h-80 lg:h-95  overflow-hidden">
         <Image
           src="/header-img-3.jpeg"
           alt={`img-header`}
@@ -15,12 +15,12 @@ function Herobar() {
           className="w-full h-100 object-cover "
         />
       </div>{" "}
-      <div className="absolute  inset-0 top-25 md:top-30 lg:top-35  z-30 max-w-5xl mx-auto w-full px-6 flex flex-col gap-y-3.5">
+      <div className="absolute  inset-0 top-37 md:top-30 lg:top-35  z-30 max-w-5xl mx-auto w-full px-6 flex flex-col gap-y-3.5">
         <div>
-          <h1 className="text-white font-bold md:text-2xl lg:text-4xl ">
+          <h1 className="text-white font-bold text-xl md:text-2xl lg:text-4xl ">
             เรียนรู้ผ่านโปรเจกต์จริง เข้าใจง่าย
           </h1>
-          <h1 className="text-sky-400 font-bold md:text-xl lg:text-3xl ">
+          <h1 className="text-sky-400 font-bold text-base md:text-xl lg:text-3xl ">
             เป็นขั้นตอน พร้อมต่อยอดสู่อาชีพสาย Tech
           </h1>
         </div>
@@ -28,7 +28,7 @@ function Herobar() {
           <Link href="/my-courses">
             <button
               type="button"
-              className="bg-blue-600 text-white text-sm cursor-pointer px-2  rounded-xl py-1 md:text-base lg:text-lg  md:px-3  md:py-2 md:rounded-2xl transition duration-300 ease-out hover:scale-105"
+              className="bg-blue-600 text-white rounded-xl  cursor-pointer px-3  py-1  text-base  md:text-base lg:text-lg  md:px-3  md:py-2 md:rounded-2xl transition duration-300 ease-out hover:scale-105"
             >
               คอร์สเรียนทั้งหมด
             </button>
