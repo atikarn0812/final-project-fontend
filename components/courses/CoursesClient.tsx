@@ -123,7 +123,7 @@ function CoursesClient({ courses, categories, initialCategory }: coursesType) {
             <Link
               href={`/courses/${item.id}`}
               key={item.id}
-              className="bg-slate-950/80 overflow-hidden text-white rounded-2xl w-full shadow-lg border-2 border-blue-600 transition-transform duration-300 ease-out hover:scale-103"
+              className="bg-slate-950/80 relative overflow-hidden text-white rounded-2xl w-full shadow-lg border-2 border-blue-600 transition-transform duration-300 ease-out hover:scale-103"
             >
               <Image
                 src={item.image}
@@ -132,7 +132,11 @@ function CoursesClient({ courses, categories, initialCategory }: coursesType) {
                 height={1080}
                 className="w-full h-25 md:h-35 object-cover "
               />
-              <div className="p-2.5">
+
+              <div className="p-2.5 ">
+                <p className="absolute z-10 top-17  md:top-25  text-xs md:text-sm text-center right-1 bg-blue-600 opacity-80 md:opacity-85 rounded-md  p-1 ">
+                  {item.category}
+                </p>
                 <h3 className="text-xs md:text-base lg:text-lg line-clamp-1">
                   {item.name}
                 </h3>
