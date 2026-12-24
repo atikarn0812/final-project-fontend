@@ -57,11 +57,11 @@ function CoursesClient({ courses, categories, initialCategory }: coursesType) {
         <h3 className="font-bold text-base md:text-xl lg:text-2xl text-slate-950/80 dark:text-slate-300 ">{`คอร์สเรียน ${selectedCategory}`}</h3>
         <div className="flex order-first md:order-last  gap-3.5">
           <Search setSearchQuery={setSearchQuery} />
-          <div className="bg-blue-600  relative p-1 md:p-2 w-auto rounded-lg border border-blue-800">
+          <div className="bg-blue-600  relative p-2 w-auto rounded-lg border border-blue-800">
             {/* ปุ่ม หมวดหมู่ */}
 
             <button
-              className=" cursor-pointer text-sm md:text-base text-white "
+              className=" cursor-pointer w-27 md:w-auto text-sm md:text-base text-white "
               onClick={() => isToggle()}
             >
               หมวดหมู่: {selectedCategory}
