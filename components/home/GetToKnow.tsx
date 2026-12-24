@@ -4,8 +4,8 @@ import Link from "next/link";
 
 function GetToKnow() {
   return (
-    <div className="flex flex-col md:grid grid-cols-12 py-4 md:py-9 gap-5 md:gap-13">
-      <div className="col-span-6">
+    <div className="flex flex-col sm:grid grid-cols-12 py-4 md:py-9 gap-5 md:gap-13">
+      <div className="sm:col-span-4 md:col-span-6">
         <Image
           src="/GetToKnow.jpeg"
           alt=""
@@ -14,7 +14,7 @@ function GetToKnow() {
           className="w-full h-35 md:h-50 object-cover rounded-2xl shadow-md"
         />
       </div>
-      <div className="col-span-6 flex flex-col gap-y-2">
+      <div className="sm:col-span-8 md:col-span-6 flex flex-col gap-y-2">
         <h3 className="font-semibold text-2xl  lg:text-3xl text-blue-600">
           Get To Know Code Craft
         </h3>
