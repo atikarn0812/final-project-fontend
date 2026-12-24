@@ -4,7 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/navbar/Navbar";
 import { Prompt } from "next/font/google";
 import Footer from "@/components/footer/Footer";
-import { ThemeProvider } from "@/components/ThemeProvider";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { Suspense } from "react";
 
 const geistSans = Geist({
