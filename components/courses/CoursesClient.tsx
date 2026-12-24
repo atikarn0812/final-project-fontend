@@ -69,7 +69,7 @@ function CoursesClient({ courses, categories, initialCategory }: coursesType) {
             {/* เมื่อค่า isOpen จากState เป็นจริงมันจะทำงาน*/}
             <div className="cursor-pointer text-slate-100 ">
               {isOpen && (
-                <div className="absolute left-0 right-0 top-12 p-1 text-sm  md:text-base md:p-2 rounded-lg border border-blue-800  bg-linear-to-br from-blue-600 via-sky-500 to-blue-300  py-2 flex flex-col gap-y-1 ">
+                <div className="absolute left-0 z-20 right-0 top-12 p-1 text-sm  md:text-base md:p-2 rounded-lg border border-blue-800  bg-linear-to-br from-blue-600 via-sky-500 to-blue-300  py-2 flex flex-col gap-y-1 ">
                   <p
                     className="transition-transform duration-200 ease-out hover:bg-blue-600 hover:scale-102 rounded-md px-1"
                     onClick={() => {
